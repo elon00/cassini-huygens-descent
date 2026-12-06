@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms cassini_huygens_descent_reentrancy_blocked
+#print axioms cassini_huygens_descent_underpaid_rejected
+#print axioms cassini_huygens_descent_zero_owner_rejected
+#print axioms cassini_huygens_descent_mint_preserves_cap
+#print axioms cassini_huygens_descent_mint_conserves_supply_diff
+end LeanVerify
